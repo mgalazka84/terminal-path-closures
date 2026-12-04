@@ -1,0 +1,16 @@
+{
+  "single_closure": 25,
+  "iterated_closure": 25,
+  "boundary_voronoi_and_packing": 125,
+  "exact_minor_checks": 11,
+  "positive_minor_controls": 5,
+  "examples": {
+    "closure_t4_h4": {
+      "vertices": 23,
+      "affine_ratio": 22
+    },
+    "boundary_t4_k2_s2": 14,
+    "boundary_t4_k2_s3": 27
+  },
+  "all_checks_passed": true
+}

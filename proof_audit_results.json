@@ -1,0 +1,59 @@
+{
+  "scope": "Finite verification only; general statements rely on mathematical proofs and the cited results.",
+  "small_graphs": {
+    "connected_labelled_graphs": 772,
+    "closure_and_recurrence_parameter_checks": 209984,
+    "iterated_closure_checks": 104992,
+    "affine_incidence_checks": 10636,
+    "pairwise_interface_checks": 161916,
+    "global_boundary_checks": 330486
+  },
+  "explicit_closures": {
+    "outerplanar_values": [
+      {
+        "h": 2,
+        "outerplanar_affine_ratio": 3
+      },
+      {
+        "h": 3,
+        "outerplanar_affine_ratio": 7
+      },
+      {
+        "h": 4,
+        "outerplanar_affine_ratio": 15
+      },
+      {
+        "h": 5,
+        "outerplanar_affine_ratio": 31
+      },
+      {
+        "h": 6,
+        "outerplanar_affine_ratio": 63
+      },
+      {
+        "h": 7,
+        "outerplanar_affine_ratio": 127
+      }
+    ],
+    "iteration_instances": 7,
+    "theta_instances": 48
+  },
+  "algorithm_lower_bound": {
+    "left_ball_formulas": 980,
+    "right_ball_formulas": 1260,
+    "unique_witness_choices": 980,
+    "parameter_instances": 32,
+    "packing_and_domination_certificates": 32
+  },
+  "CHW_localization": {
+    "cell_localizations": 78,
+    "graph_identifier_instances": 24
+  },
+  "ladder_equality_instances": 25,
+  "exact_constants": {
+    "b_6_3": "3129/4",
+    "delta_2_3": "88115785/16"
+  },
+  "all_checks_passed": true,
+  "elapsed_seconds": 2.72
+}
